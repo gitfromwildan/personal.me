@@ -22,7 +22,7 @@ jobs:
 
       # Installs Vite+, the Node.js and Bun versions the repo pins, and the dependencies
       # (`vp install`). An exact version, as the Vite+ docs ask: the v1 tag is no longer moved.
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.22.1
         with:
           cache: true
 
